@@ -1,0 +1,11 @@
+let add = function (a, b) {    
+    return a + b;    
+}
+console.log(add(55, 45));
+
+
+
+let greet = function (str) {
+    console.log(str);    
+}
+greet("Good Morning")
