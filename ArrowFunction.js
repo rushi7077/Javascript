@@ -1,0 +1,7 @@
+let display = ()=>console.log("Hello world");
+
+display()
+
+let add = (a, b) => console.log(a + b);
+
+add(55,45)
