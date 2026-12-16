@@ -1,0 +1,33 @@
+let arr1 = [45, "Ram", true, false, 65, "Shyam"]
+console.log(arr1);
+
+let arr2 = [45, 62, 12, 35, 78]
+console.log(arr2);
+
+console.log(arr2[2]);
+
+for (let i = 0; i < arr1.length; i++){
+    console.log(arr1[i]);
+    
+}
+for (let i in arr2) {
+    console.log(arr2[i]);
+    
+}
+
+arr2.push(100);
+console.log(arr2);
+
+arr2.pop();
+console.log(arr2);
+
+arr1.shift();
+console.log(arr1);
+
+arr1.unshift("Dayanand");
+console.log(arr1);
+
+
+
+
+
